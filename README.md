@@ -1,193 +1,162 @@
 <div align="center">
 
-<!-- Terminal-inspired animated identity -->
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=1800&pause=500&color=43D9A3&center=true&vCenter=true&width=750&height=35&lines=%24+whoami+%E2%86%92+Senbagarajan+S;%24+role+%E2%86%92+Java+Backend+Developer;%24+stack+%E2%86%92+Spring+Boot+%7C+PostgreSQL;%24+interest+%E2%86%92+AI%2FML+%26+Generative+AI;%24+status+%E2%86%92+Building+%26+Learning..." alt="Animated terminal introduction"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:171B22,100:303946&height=180&section=header&text=Senbagarajan%20S&fontSize=48&fontColor=F3F0EB&fontAlignY=40&animation=fadeIn&desc=JAVA%20BACKEND%20%7C%20SOFTWARE%20ENGINEERING%20%7C%20AI%2FML&descSize=14&descColor=C58B6B&descAlignY=68" width="100%"/>
 
 <br/>
 
-# Senbagarajan S
+<img src="https://readme-typing-svg.demolab.com?font=Roboto+Mono&size=18&duration=3500&pause=1200&color=C58B6B&center=true&vCenter=true&width=750&lines=Computer+Science+Engineering+Student;Building+Backend+Applications+with+Java;Exploring+Spring+Boot+%26+System+Design;Learning+AI%2FML+and+Generative+AI;Turning+Ideas+Into+Practical+Solutions" alt="Introduction animation"/>
 
-### Software Engineering · Java Backend · AI/ML
+<br/><br/>
 
-*Turning ideas into working software, one commit at a time.*
+<a href="https://github.com/Senbagarajan2807?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-303946?style=for-the-badge&logo=github&logoColor=F3F0EB"/></a>
+<a href="https://www.linkedin.com/in/senbagarajan-s"><img src="https://img.shields.io/badge/LINKEDIN-C58B6B?style=for-the-badge&logo=linkedin&logoColor=171B22"/></a>
+<a href="mailto:senbagarajans2807@gmail.com"><img src="https://img.shields.io/badge/EMAIL-303946?style=for-the-badge&logo=gmail&logoColor=F3F0EB"/></a>
 
-<br/>
+<br/><br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Explore%20Repositories-43D9A3?style=flat-square&logo=github&logoColor=black)](https://github.com/Senbagarajan2807)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-286B57?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/senbagarajan-s)
-[![Email](https://img.shields.io/badge/Email-Say%20Hello-C99B52?style=flat-square&logo=gmail&logoColor=black)](mailto:senbagarajans2807@gmail.com)
-
-![Profile Views](https://komarev.com/ghpvc/?username=Senbagarajan2807&label=PROFILE+VISITORS&color=43D9A3&style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=Senbagarajan2807&label=PROFILE+VIEWS&color=C58B6B&style=flat-square)
 
 </div>
 
 ---
 
-### `01 / INTRODUCTION`
+## About Me
 
-```java
-public class Developer {
+I'm a **Third-Year Computer Science and Engineering student** at **Government College of Engineering, Tirunelveli**, passionate about software engineering and building practical applications.
 
-    String name = "Senbagarajan S";
-    String education = "Computer Science Engineering";
-    String college = "Government College of Engineering, Tirunelveli";
+My primary interest lies in **Java Backend Development**, where I enjoy designing REST APIs, working with relational databases, and understanding how scalable applications are built.
 
-    String primaryFocus = "Java Backend Development";
-
-    String[] interests = {
-        "Software Engineering",
-        "Machine Learning",
-        "Generative AI",
-        "Problem Solving"
-    };
-
-    String currentGoal = "Become a better engineer every day.";
-}
-```
-
-I'm a third-year Computer Science and Engineering student interested in designing backend systems, building practical applications, and understanding the engineering principles behind reliable software.
-
-I enjoy learning by building, experimenting with technologies, and strengthening my computer science fundamentals.
+- Focused on **Java, Spring Boot, and Backend Development**.
+- Building RESTful APIs and database-driven applications.
+- Exploring Machine Learning, Deep Learning, NLP, and Generative AI.
+- Strengthening fundamentals in Data Structures, Algorithms, OOP, and System Design.
+- Interested in software engineering, problem-solving, and real-world applications.
 
 ---
 
-### `02 / TECH STACK`
+## Technical Skills
 
-**Languages**
+**Programming Languages**
 
-![Java](https://img.shields.io/badge/Java-43D9A3?style=flat-square&logo=openjdk&logoColor=101B19)
-![Python](https://img.shields.io/badge/Python-377D69?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-596C63?style=flat-square&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-C99B52?style=flat-square&logo=javascript&logoColor=101B19)
+![Java](https://img.shields.io/badge/Java-C58B6B?style=flat-square&logo=openjdk&logoColor=171B22)
+![Python](https://img.shields.io/badge/Python-46596D?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-59636F?style=flat-square&logo=c&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-D6B987?style=flat-square&logo=javascript&logoColor=171B22)
 
-**Backend Engineering**
+**Backend Development**
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-43D9A3?style=flat-square&logo=springboot&logoColor=101B19)
-![Spring MVC](https://img.shields.io/badge/Spring_MVC-377D69?style=flat-square&logo=spring&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-596C63?style=flat-square&logo=hibernate&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-286B57?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-657B69?style=flat-square&logo=springboot&logoColor=white)
+![Spring MVC](https://img.shields.io/badge/Spring_MVC-657B69?style=flat-square&logo=spring&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59636F?style=flat-square&logo=hibernate&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-46596D?style=flat-square)
 
-`Java` `Spring Boot` `Spring MVC` `Spring Data JPA` `Hibernate` `REST APIs`
+Java • Spring Boot • Spring MVC • Spring Data JPA • Hibernate • REST APIs
 
 **Databases**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-377D69?style=flat-square&logo=postgresql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-286B57?style=flat-square&logo=postgresql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-46596D?style=flat-square&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-59636F?style=flat-square&logo=postgresql&logoColor=white)
 
 **AI / Machine Learning**
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-C99B52?style=flat-square&logo=tensorflow&logoColor=101B19)
-![LangChain](https://img.shields.io/badge/LangChain-377D69?style=flat-square&logo=langchain&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-C58B6B?style=flat-square&logo=tensorflow&logoColor=171B22)
+![LangChain](https://img.shields.io/badge/LangChain-657B69?style=flat-square&logo=langchain&logoColor=white)
 
-`Machine Learning` `Deep Learning` `NLP` `Generative AI` `RAG` `Embeddings`
+Machine Learning • Deep Learning • NLP • Generative AI • RAG • Embeddings
 
-**Developer Tools**
+**Tools & Platforms**
 
-![Git](https://img.shields.io/badge/Git-596C63?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-101B19?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-377D69?style=flat-square&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-286B57?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-C99B52?style=flat-square&logo=postman&logoColor=101B19)
+![Git](https://img.shields.io/badge/Git-59636F?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-303946?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-46596D?style=flat-square&logo=docker&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-46596D?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-C58B6B?style=flat-square&logo=postman&logoColor=171B22)
 
 ---
 
-### `03 / PROJECTS`
+## Featured Projects
 
-Things I've been building and experimenting with.
-
-**01. AI-Powered PDF Question Answering System**
+### AI-Powered PDF Question Answering System
 
 A Retrieval-Augmented Generation application that processes PDF documents, retrieves relevant information using vector embeddings, and generates context-aware responses.
 
-`Python` `LangChain` `ChromaDB` `Gemini API` `Embeddings`
+**Technologies:** Python • LangChain • ChromaDB • Gemini API • Embeddings
 
-**02. Book Management REST API**
+### Book Management REST API
 
-A backend application implementing RESTful CRUD operations, database integration, and structured API endpoints.
+A backend application implementing RESTful CRUD operations with Spring Boot, database integration, and structured API endpoints.
 
-`Java` `Spring Boot` `Spring Data JPA` `Hibernate` `PostgreSQL`
+**Technologies:** Java • Spring Boot • Spring Data JPA • Hibernate • PostgreSQL
 
-**03. Java Computer Networks**
+### Java Computer Networks
 
-Exploring networking fundamentals through practical Java socket programming.
+A practical networking project exploring core Computer Networks concepts through Java socket programming.
 
 - V1 — Basic TCP Client-Server Communication
 - V2 — Multiple Clients using Multithreading
 - V3 — TCP Message Broadcasting
 
-`Java` `TCP/IP` `Socket Programming` `Multithreading`
+**Technologies:** Java • TCP/IP • Socket Programming • Multithreading • Concurrent Collections
 
-[Explore Repository →](https://github.com/Senbagarajan2807/java-computer-networks)
+[View Repository](https://github.com/Senbagarajan2807/java-computer-networks)
 
-**04. TaskFlow — React Practice Project**
+### TaskFlow — React Practice Project
 
 A task management application built to practice React fundamentals, reusable components, state management, and event handling.
 
-`React` `JavaScript` `CSS`
+**Features:** Add Tasks • Complete Tasks • Delete Tasks • Filter Tasks
 
-[Live Demo →](https://taskflow-react-practice.vercel.app/)
+**Technologies:** React • JavaScript • CSS
 
----
-
-### `04 / DEVELOPMENT LOG`
-
-```text
-[CURRENTLY LEARNING]
-
-> Java & Spring Boot
-> Data Structures and Algorithms
-> Database Design & Relationships
-> Low-Level Design
-> System Design
-> Machine Learning & Generative AI
-
-[OBJECTIVE]
-
-Build strong fundamentals.
-Develop practical projects.
-Become industry-ready.
-```
+[Live Demo](https://taskflow-react-practice.vercel.app/)
 
 ---
 
-### `05 / GITHUB ANALYTICS`
+## GitHub Statistics
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Senbagarajan2807&show_icons=true&theme=transparent&hide_border=true&title_color=43D9A3&icon_color=C99B52&text_color=A8B8AF&ring_color=43D9A3"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Senbagarajan2807&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C58B6B&icon_color=D6B987&text_color=B7BEC8&rank_icon=github"/>
 
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Senbagarajan2807&theme=transparent&hide_border=true&ring=43D9A3&fire=C99B52&currStreakLabel=43D9A3&sideLabels=A8B8AF&dates=82948A"/>
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Senbagarajan2807&hide_border=true&background=0D1117&ring=C58B6B&fire=D6B987&currStreakLabel=C58B6B&sideLabels=B7BEC8&dates=8C959F"/>
 
 </div>
 
+## Contribution Activity
+
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Senbagarajan2807&bg_color=0D1110&color=43D9A3&line=C99B52&point=F5F0E6&area=true&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Senbagarajan2807&bg_color=0D1117&color=C58B6B&line=D6B987&point=F3F0EB&area=true&hide_border=true" width="100%"/>
 
 </div>
 
 ---
 
-### `06 / CONNECT`
+## Currently Working On
+
+- Strengthening Java and Spring Boot fundamentals.
+- Practicing Data Structures and Algorithms.
+- Building backend applications and REST APIs.
+- Improving database design and relational modelling.
+- Learning Low-Level Design and System Design.
+- Exploring Machine Learning and Generative AI through practical projects.
+
+---
+
+## Connect With Me
 
 <div align="center">
 
-<a href="https://github.com/Senbagarajan2807">GitHub</a> •
-<a href="https://www.linkedin.com/in/senbagarajan-s">LinkedIn</a> •
-<a href="mailto:senbagarajans2807@gmail.com">Email</a>
+<a href="mailto:senbagarajans2807@gmail.com"><img src="https://img.shields.io/badge/Email-C58B6B?style=for-the-badge&logo=gmail&logoColor=171B22"/></a>
+<a href="https://www.linkedin.com/in/senbagarajan-s"><img src="https://img.shields.io/badge/LinkedIn-46596D?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/Senbagarajan2807"><img src="https://img.shields.io/badge/GitHub-303946?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <br/><br/>
 
-```text
-while(alive) {
-    learn();
-    build();
-    solveProblems();
-    repeat();
-}
-```
+*Building practical projects. Strengthening fundamentals. Growing as an engineer.*
 
-**Not just writing code. Learning how to engineer solutions.**
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:303946,100:171B22&height=6&section=footer" width="100%"/>
 
 </div>
